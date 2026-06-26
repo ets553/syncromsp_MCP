@@ -3,6 +3,16 @@
 A [Model Context Protocol](https://modelcontextprotocol.io) server that exposes the
 [SyncroMSP](https://syncromsp.com) REST API as tools an LLM can call.
 
+## Install
+
+The recommended path is Docker. See [INSTALL.md](INSTALL.md) for the full
+walkthrough — it covers both pulling the pre-built image from
+`ghcr.io/ets553/syncromsp-mcp` (private; requires GitHub access) and
+building from source.
+
+A bare Python install is also fine for development — see "Python install"
+at the bottom of this file.
+
 ## What's exposed
 
 | Area | Tools |
@@ -14,9 +24,9 @@ A [Model Context Protocol](https://modelcontextprotocol.io) server that exposes 
 | Invoices | `list_invoices`, `get_invoice` |
 | RMM alerts | `list_rmm_alerts`, `mute_rmm_alert`, `resolve_rmm_alert` |
 
-## Setup
+## Python install
 
-Requires Python 3.10+.
+For development without Docker. Requires Python 3.10+.
 
 ```bash
 pip install -e .
